@@ -1,7 +1,7 @@
-## ==========================================================
+## =================================
 ## REDES NEURAIS MLP APLICADAS À ENTOMOLOGIA FORENSE
 ## Estimativa do Intervalo Pós-Morte (IPM) usando Desenvolvimento Larval
-## =========================================================
+## =================================
 
 
 CONTEXTO DO PROBLEMA:
